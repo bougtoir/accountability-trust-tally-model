@@ -1,0 +1,6 @@
+{"kind": "technical_check", "R": 2000, "wall_seconds": 5.426123380661011}
+
+real	0m5.593s
+user	0m5.371s
+sys	0m0.105s
+96 contrast rows; 0 outside SE bound

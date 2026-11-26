@@ -1,0 +1,1 @@
+9000 grid rows; 10 named-case rows; 600 region rows; 24 named-choice rows; 894 grid rows with payoff-dependent choice

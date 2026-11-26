@@ -1,0 +1,4 @@
+M_REGION rows 600 ; keys in grid 600 ; rows disagreeing with auditor count: 0
+M_REGION: n_choice_payoff_dependent equal for smooth and indicator rows of each arm: True
+NAMED_CHOICES rows 24 ; Delta/choice disagreeing with closed form: 0 ; flag disagreeing: 0
+05 P5 smooth choice statements (TRUST,TAU,BOTH) reproduced: True

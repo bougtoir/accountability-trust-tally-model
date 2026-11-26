@@ -1,0 +1,49 @@
+PASS E1-E9 vectorised run_arm == scalar contract reference (3 param sets x 4 arms x 40 reps) :: mismatches=0, max|dV,dW|=1.82e-12
+PASS trace: winners 0,0,1,0,0,1 :: [np.int64(0), np.int64(0), np.int64(1), np.int64(0), np.int64(0), np.int64(1)]
+PASS T08: continuous winner uses only the immediately preceding S (k1 tau=0.6)
+PASS T04: winner of k1 (person 0) skips k2 -> no assessed candidate from person 0; person 1 not assessed
+PASS T05: re-entrant person 0 at k3 unassessed, TRUST=tau=1 (winner of k2 is person 1, so person 1 assessed)
+PASS T09: assessed with S=1 behaves as default (k4 person 0 TRUST=tau=1, assessed=1)
+PASS T10: replacement 4 at k5 inherits nothing (unassessed, defaults)
+PASS T09/P1: k4 tallies identical across BASE and BOTH (S=1 record)
+PASS T11: BASE stores TRUST=S for assessed but ignores it (W=V)
+PASS T12: TRUST_ONLY tau=1 everywhere, trust stored
+PASS turnover: continuing share ~= p_return :: 0.7001
+PASS re-entry: unconditional share of vacancies (<= p_reentry because pool can be empty) :: 0.2831; vacancies with empty pool=892
+PASS re-entry: P(re-entry | vacancy, pool non-empty) ~= p_reentry :: 0.3023 over 14814 vacancies (600 replicates)
+PASS re-entry never occurs with an empty pool :: 0
+PASS continuing candidates keep slot and ID
+PASS re-entrant absent at k-1, present earlier (2000 sampled)
+PASS S* marginal mean F=[1.0, 1.0] rho=0.0 :: mean=0.5002 target=0.5000, lag1 corr same person=0.002 (theory rho^2=0.00)
+PASS   persistence corr ~ rho^2 F=[1.0, 1.0] rho=0.0
+PASS S* marginal mean F=[1.0, 1.0] rho=0.5 :: mean=0.5015 target=0.5000, lag1 corr same person=0.253 (theory rho^2=0.25)
+PASS   persistence corr ~ rho^2 F=[1.0, 1.0] rho=0.5
+PASS S* marginal mean F=[1.0, 1.0] rho=0.9 :: mean=0.5030 target=0.5000, lag1 corr same person=0.812 (theory rho^2=0.81)
+PASS   persistence corr ~ rho^2 F=[1.0, 1.0] rho=0.9
+PASS S* marginal mean F=[2.0, 4.0] rho=0.0 :: mean=0.3336 target=0.3333, lag1 corr same person=0.001 (theory rho^2=0.00)
+PASS   persistence corr ~ rho^2 F=[2.0, 4.0] rho=0.0
+PASS S* marginal mean F=[2.0, 4.0] rho=0.5 :: mean=0.3325 target=0.3333, lag1 corr same person=0.252 (theory rho^2=0.25)
+PASS   persistence corr ~ rho^2 F=[2.0, 4.0] rho=0.5
+PASS S* marginal mean F=[2.0, 4.0] rho=0.9 :: mean=0.3313 target=0.3333, lag1 corr same person=0.812 (theory rho^2=0.81)
+PASS   persistence corr ~ rho^2 F=[2.0, 4.0] rho=0.9
+PASS S* marginal mean F=[4.0, 2.0] rho=0.0 :: mean=0.6664 target=0.6667, lag1 corr same person=0.002 (theory rho^2=0.00)
+PASS   persistence corr ~ rho^2 F=[4.0, 2.0] rho=0.0
+PASS S* marginal mean F=[4.0, 2.0] rho=0.5 :: mean=0.6679 target=0.6667, lag1 corr same person=0.249 (theory rho^2=0.25)
+PASS   persistence corr ~ rho^2 F=[4.0, 2.0] rho=0.5
+PASS S* marginal mean F=[4.0, 2.0] rho=0.9 :: mean=0.6690 target=0.6667, lag1 corr same person=0.809 (theory rho^2=0.81)
+PASS   persistence corr ~ rho^2 F=[4.0, 2.0] rho=0.9
+PASS CRN keyed by person: identical (person,k) gets identical S* and valence across different turnover settings :: cells compared=2219
+PASS y owned by person across turnover settings
+PASS no future leakage: S* from term k on never affects elections 0..k
+PASS estimands match independent loop recomputation (window k=2..K, 1-based) and lie in [0,1] :: bad=0
+PASS INTERACTION = BOTH - TRUST - TAU + BASE, SE = sd/sqrt(n), two-sided p
+PASS Holm step-down over the 4 contrasts
+PASS CI half-width uses z_0.975
+PASS worst-case contrast (+1/-1 half/half): realised SE vs 0.005 bound :: se=0.00500006; > 0.005 by 6.25e-08 (ddof=1 factor sqrt(n/(n-1)))
+PASS P1: x_A(1)=d0 and x_A(s)<=d0 for all arms on the grid
+PASS P2: payoff nondecreasing in s (both payoffs)
+PASS P4: s_M=1, beta>0 => smooth Delta_BOTH > max single (grid, det_1.0_0.4)
+INFO regime-B grid: 75 (pledge,d0,beta) combos; sign(BOTH-max single) payoff-dependent in 41; any per-arm Delta sign differs in 45; (arm,B,dp) choice M/O differs between payoffs in 447 of 4500 grid rows per payoff
+INFO example choice-dependent grid rows: [('det_1.0_0.4', -1.0, 0.0, 'TAU_ONLY', 0.05, 0.5), ('det_1.0_0.4', -1.0, 0.0, 'TAU_ONLY', 0.05, 1.0), ('det_1.0_0.4', -1.0, 0.0, 'TAU_ONLY', 0.1, 1.0)]
+PASS REGIME_B_GRID.csv carries sign(BOTH-max single) and payoff-dependence flag (plan 08 outputs) :: columns=['pledges', 'd0', 'beta', 'payoff', 'arm', 'B', 'delta_p_next', 'Delta', 'D', 'choice', 'sign_BOTH_minus_best_single', 'payoff_dependent_BOTH_vs_single', 'arm_sign_payoff_dependent']
+SUMMARY fails: []

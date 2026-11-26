@@ -1,0 +1,46 @@
+{
+  "name": "TATSUKI-R 1.0 run configuration",
+  "status": "FROZEN before implementation and before any outcome of this lineage",
+  "source_plan": "tatsuki_r10_incentive_contract_20261126/08_EXPERIMENT_PLAN_NOT_FROZEN.md (author decisions 2026-11-26 19:02 and 19:08 JST)",
+  "frozen_utc": "2026-11-26T10:40:00Z",
+  "rules": {
+    "unassessed_default": {"TRUST": 1.0, "tau": 1.0, "assessed_flag_separate": true},
+    "utility": "U0 + a_trust*beta_trust*(TRUST-1); u_abs fixed",
+    "tau": "S_prev if a_tau and eligible else 1; applied once to the tally; never in utility",
+    "eligibility": "won previous election and runs now; one-shot; skip retires",
+    "tie_break": "lowest person ID"
+  },
+  "arms": {"BASE": [0, 0], "TRUST_ONLY": [1, 0], "TAU_ONLY": [0, 1], "BOTH": [1, 1]},
+  "regime_A": {
+    "fixed": {"P": 3, "K": 30, "N": 10000, "alpha": 1.0, "sigma_nu": 0.3, "u_abs": -1.0, "p_reentry": 0.3,
+              "x_g": [-1.0, -0.5, 0.0, 0.5, 1.0], "n_g": [0.2, 0.2, 0.2, 0.2, 0.2], "y_dist": "U(-1,1) per person"},
+    "grid": {"F": [[1.0, 1.0], [2.0, 4.0], [4.0, 2.0]], "rho": [0.0, 0.5, 0.9], "beta_trust": [0.0, 0.5, 1.0, 2.0], "p_return": [1.0, 0.7]},
+    "grid_order": ["F", "rho", "beta_trust", "p_return"],
+    "R": 40000,
+    "chunk_size": 10000,
+    "master_seed": 20261126,
+    "estimand_window": "elections k = 2..K (1-based)",
+    "estimands": ["mean_S_winner", "reversal_rate", "share_weight_lt1", "mean_weight", "incumbent_reelection", "turnout"],
+    "contrasts": ["TRUST_ONLY-BASE", "TAU_ONLY-BASE", "BOTH-BASE", "INTERACTION"],
+    "inference": {"ci": 0.95, "test": "two-sided normal approximation on per-replicate contrasts", "multiplicity": "Holm over the 4 contrasts within each (estimand, cell)", "SESOI": null},
+    "precision_bound": {"arm_minus_base_se_max": 0.005, "interaction_se_max": 0.01}
+  },
+  "regime_B": {
+    "B": [0.0, 0.05, 0.1, 0.2, 0.5],
+    "delta_p_next": [0.0, 0.5, 1.0],
+    "d0": [-1.0, 0.0, 0.8],
+    "beta": [0.0, 0.5, 1.0, 2.0, 4.0],
+    "pledges": {"deterministic": [[1.0, 0.4], [0.9, 0.4], [0.5, 0.1], [0.5, 0.5]], "P6_lottery": {"M": [[0.5, 1.0]], "O": [[0.0, 0.5], [1.0, 0.5]]}},
+    "named_cases": {
+      "C1": {"d0": 0.0, "beta": 1.0, "M": [[0.9, 1.0]], "O": [[0.4, 1.0]]},
+      "C2": {"d0": 0.8, "beta": 4.0, "M": [[0.5, 1.0]], "O": [[0.1, 1.0]]},
+      "C3": {"d0": 0.3, "beta": 1.0, "M": [[0.8, 1.0]], "O": [[0.5, 1.0]]},
+      "P6_d0_0": {"d0": 0.0, "beta": 1.0, "M": [[0.5, 1.0]], "O": [[0.0, 0.5], [1.0, 0.5]]},
+      "P6_d0_0.3": {"d0": 0.3, "beta": 1.0, "M": [[0.5, 1.0]], "O": [[0.0, 0.5], [1.0, 0.5]]}
+    },
+    "payoffs": {"smooth": "W_j/(W_j+W_r) = L(x), primary analytic proxy, not an actual electoral consequence", "indicator": "1[x>0] + 0.5*1[x=0], independent verification"},
+    "tie_rule_choice": "M iff D >= 0",
+    "payoff_dependence_flag": "sign(Delta_BOTH - max(Delta_TRUST_ONLY, Delta_TAU_ONLY)) differs between payoffs; per-arm sign differences reported separately",
+    "monte_carlo": false
+  }
+}

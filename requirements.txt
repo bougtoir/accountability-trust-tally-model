@@ -1,0 +1,5 @@
+# Exact versions used for the recorded public clean-clone reproduction (2026-11-26, Python 3.10.12, Linux x86_64).
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.3
+pytest==9.2.0

@@ -1,0 +1,10 @@
+new columns: ['se_pop']
+rows 96 96 ; all round-1 columns except se_within_bound identical to 17487d7 technical run: True
+se_within_bound changed rows: 0
+se_pop <= se in all rows: True
+se_within_bound == (se_pop <= se_bound): True
+arm means identical to 17487d7 run: True
+cell_00.npz npz arrays identical: True
+cell_07.npz npz arrays identical: True
+cell_40.npz npz arrays identical: True
+cell_71.npz npz arrays identical: True

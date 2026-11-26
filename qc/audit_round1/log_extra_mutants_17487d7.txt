@@ -1,0 +1,18 @@
+E-P1_window_includes_election1 SURVIVED 
+E-S1_reversal_always_zero SURVIVED 
+E-S2_share_counts_weight_eq_1 SURVIVED 
+E-S2_mean_weight_unweighted SURVIVED 
+E-S3_denominator_all_elections SURVIVED 
+E-S4_turnout_share_of_voters_not_N SURVIVED 
+SE_divides_by_n SURVIVED 
+CI_uses_z_0.95 SURVIVED 
+p_one_sided SURVIVED 
+interaction_sign_flipped SURVIVED 
+reentry_ignores_p_reentry SURVIVED 
+valence_keyed_by_slot_not_person SURVIVED 
+S_star_keyed_by_slot_not_person KILLED FAILED tests/test_contract_F01_F27.py::test_F12_common_random_numbers_and_no_future_leakage
+incumbent_exit_prob_differs SURVIVED 
+grid_choice_uses_smooth_for_indicator_rows SURVIVED 
+grid_flag_constant_false SURVIVED 
+named_cases_C3_d0_changed KILLED FAILED tests/test_contract_F01_F27.py::test_F19_nonadditivity_C2_C3 - Asserti...
+survived: 15 of 17

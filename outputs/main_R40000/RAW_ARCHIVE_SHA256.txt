@@ -1,0 +1,3 @@
+7aeeebd0fcc69497f3b4da77f382f4824aa5caab6ef2c8c57b1250c7df33f906  TATSUKI_R1_MAIN_R40000_RAW.tar.gz
+# Raw per-cell npz (72 cells, 257 MB) are not in git. Archive: TATSUKI_R1_MAIN_R40000_RAW.tar.gz (kept outside the repository by the author; not publicly distributed).
+# Per-cell SHA-256 values are in RUN_META.json; the archive is regenerable bit-for-bit with `python3 scripts/run_regime_A.py --out results/main` at the recorded commit.

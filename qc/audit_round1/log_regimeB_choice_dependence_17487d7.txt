@@ -1,0 +1,12 @@
+grid keys 4500 ; choice differs between payoffs: 447
+choice differs but arm_sign_payoff_dependent False: 164
+choice differs and BOTH flags False: 76
+('det_1.0_0.4', '0.0', '0.0', 'TAU_ONLY', '0.2', '0.5') smooth Delta 0.2142857142857143 D -0.09285714285714286 O | indicator Delta 0.5 D 0.04999999999999999 M | flags False False
+('det_1.0_0.4', '0.0', '0.0', 'TAU_ONLY', '0.5', '1.0') smooth Delta 0.2142857142857143 D -0.2857142857142857 O | indicator Delta 0.5 D 0.0 M | flags False False
+('det_1.0_0.4', '0.0', '0.0', 'BOTH', '0.2', '0.5') smooth Delta 0.2142857142857143 D -0.09285714285714286 O | indicator Delta 0.5 D 0.04999999999999999 M | flags False False
+('det_1.0_0.4', '0.0', '0.0', 'BOTH', '0.5', '1.0') smooth Delta 0.2142857142857143 D -0.2857142857142857 O | indicator Delta 0.5 D 0.0 M | flags False False
+('det_1.0_0.4', '0.8', '0.0', 'TAU_ONLY', '0.2', '0.5') smooth Delta 0.21901444455832703 D -0.0904927777208365 O | indicator Delta 1.0 D 0.3 M | flags False False
+('det_1.0_0.4', '0.8', '0.0', 'TAU_ONLY', '0.5', '0.5') smooth Delta 0.21901444455832703 D -0.39049277772083646 O | indicator Delta 1.0 D 0.0 M | flags False False
+('det_1.0_0.4', '0.8', '0.0', 'TAU_ONLY', '0.5', '1.0') smooth Delta 0.21901444455832703 D -0.280985555441673 O | indicator Delta 1.0 D 0.5 M | flags False False
+('det_1.0_0.4', '0.8', '0.0', 'BOTH', '0.2', '0.5') smooth Delta 0.21901444455832703 D -0.0904927777208365 O | indicator Delta 1.0 D 0.3 M | flags False False
+[(('P6_lottery', 'TAU_ONLY'), 20), (('det_0.5_0.1', 'TAU_ONLY'), 15), (('det_0.5_0.1', 'TRUST_ONLY'), 7), (('P6_lottery', 'TRUST_ONLY'), 7), (('det_1.0_0.4', 'TAU_ONLY'), 5), (('det_1.0_0.4', 'BOTH'), 5), (('det_0.9_0.4', 'TAU_ONLY'), 5), (('det_0.9_0.4', 'BOTH'), 5), (('P6_lottery', 'BOTH'), 4), (('det_0.5_0.1', 'BOTH'), 3)]

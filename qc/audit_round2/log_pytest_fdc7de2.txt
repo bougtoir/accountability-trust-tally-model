@@ -1,0 +1,44 @@
+============================= test session starts ==============================
+platform linux -- Python 3.10.12, pytest-8.3.3, pluggy-1.7.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/ubuntu/audit_work/r2/r2copy
+plugins: anyio-4.15.1, platformdirs-4.12.4
+collecting ... collected 35 items
+
+tests/test_contract_F01_F27.py::test_F01_relabel_invariance PASSED       [  2%]
+tests/test_contract_F01_F27.py::test_F01_tie_goes_to_lowest_person_id PASSED [  5%]
+tests/test_contract_F01_F27.py::test_F02_no_party_or_slot_fields PASSED  [  8%]
+tests/test_contract_F01_F27.py::test_F03_unassessed_default_is_normative_and_flagged PASSED [ 11%]
+tests/test_contract_F01_F27.py::test_F04_eligibility_and_one_shot_expiry PASSED [ 14%]
+tests/test_contract_F01_F27.py::test_F05_beta_zero_ablation PASSED       [ 17%]
+tests/test_contract_F01_F27.py::test_F05_beta_zero_contrasts_exactly_null PASSED [ 20%]
+tests/test_contract_F01_F27.py::test_F06_tau_off_ablation PASSED         [ 22%]
+tests/test_contract_F01_F27.py::test_F07_perfect_record_equals_base PASSED [ 25%]
+tests/test_contract_F01_F27.py::test_F08_trust_changes_choice_not_tau PASSED [ 28%]
+tests/test_contract_F01_F27.py::test_F09_tau_changes_tally_not_utility PASSED [ 31%]
+tests/test_contract_F01_F27.py::test_F10_ballot_accounting_and_normalisation PASSED [ 34%]
+tests/test_contract_F01_F27.py::test_F11_person_owned_position_and_reentry PASSED [ 37%]
+tests/test_contract_F01_F27.py::test_F12_common_random_numbers_and_no_future_leakage PASSED [ 40%]
+tests/test_contract_F01_F27.py::test_F13_iid_structural_null PASSED      [ 42%]
+tests/test_contract_F01_F27.py::test_F14_theoretical_scenarios_only PASSED [ 45%]
+tests/test_contract_F01_F27.py::test_F15_large_B_gives_O PASSED          [ 48%]
+tests/test_contract_F01_F27.py::test_F16_p_next_zero PASSED              [ 51%]
+tests/test_contract_F01_F27.py::test_F17_equal_distributions_vs_equal_means PASSED [ 54%]
+tests/test_contract_F01_F27.py::test_F18_C1_per_arm PASSED               [ 57%]
+tests/test_contract_F01_F27.py::test_F19_nonadditivity_C2_C3 PASSED      [ 60%]
+tests/test_contract_F01_F27.py::test_F20_claim_lint PASSED               [ 62%]
+tests/test_contract_F01_F27.py::test_F21_no_confidence_register PASSED   [ 65%]
+tests/test_contract_F01_F27.py::test_F22_F24_no_legacy_imports_or_outputs PASSED [ 68%]
+tests/test_contract_F01_F27.py::test_F23_state_machine_trace PASSED      [ 71%]
+tests/test_contract_F01_F27.py::test_F25_indicator_independent_of_smooth PASSED [ 74%]
+tests/test_contract_F01_F27.py::test_F26_R_from_frozen_config_and_SE_bound PASSED [ 77%]
+tests/test_contract_F01_F27.py::test_F27_payoff_dependence_flag PASSED   [ 80%]
+tests/test_contract_F01_F27.py::test_F27_grid_rows_carry_flags PASSED    [ 82%]
+tests/test_contract_F01_F27.py::test_F27_choice_level_payoff_dependence PASSED [ 85%]
+tests/test_contract_F01_F27.py::test_F18_named_choice_points_match_contract_05 PASSED [ 88%]
+tests/test_contract_F01_F27.py::test_F26_contrast_inference_pinned PASSED [ 91%]
+tests/test_contract_F01_F27.py::test_estimands_match_reference_loop PASSED [ 94%]
+tests/test_contract_F01_F27.py::test_F11_turnover_probabilities PASSED   [ 97%]
+tests/test_contract_F01_F27.py::test_F12_valence_and_score_keyed_by_person PASSED [100%]
+
+============================== 35 passed in 6.32s ==============================

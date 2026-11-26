@@ -1,0 +1,119 @@
+source,item,documented,computed,tolerance,match
+03 s3,BASE V_j,333.3,333.333333,0.05,True
+03 s3,BASE W_j,333.3,333.333333,0.05,True
+03 s3,BASE V_r,333.3,333.333333,0.05,True
+03 s3,BASE W_r,333.3,333.333333,0.05,True
+03 s3,BASE winner is r (pid 1) (tie -> lower ID 0),0,0.0,0,True
+03 s3,TRUST_ONLY V_j,215.3,215.320594,0.05,True
+03 s3,TRUST_ONLY W_j,215.3,215.320594,0.05,True
+03 s3,TRUST_ONLY V_r,392.3,392.339703,0.05,True
+03 s3,TRUST_ONLY W_r,392.3,392.339703,0.05,True
+03 s3,TRUST_ONLY winner is r (pid 1),1,1.0,0,True
+03 s3,TAU_ONLY V_j,333.3,333.333333,0.05,True
+03 s3,TAU_ONLY W_j,133.3,133.333333,0.05,True
+03 s3,TAU_ONLY V_r,333.3,333.333333,0.05,True
+03 s3,TAU_ONLY W_r,333.3,333.333333,0.05,True
+03 s3,TAU_ONLY winner is r (pid 1),1,1.0,0,True
+03 s3,BOTH V_j,215.3,215.320594,0.05,True
+03 s3,BOTH W_j,86.1,86.128238,0.05,True
+03 s3,BOTH V_r,392.3,392.339703,0.05,True
+03 s3,BOTH W_r,392.3,392.339703,0.05,True
+03 s3,BOTH winner is r (pid 1),1,1.0,0,True
+03 s3,BASE turnout share,0.667,0.666667,0.0005,True
+03 s3,TRUST_ONLY turnout share,0.608,0.60766,0.0005,True
+03 s4,normalised V_j,198.1,198.111673,0.05,True
+03 s4,normalised V_r,549.7,549.74527,0.05,True
+03 s4,normalised turnout share,0.748,0.747857,0.0005,True
+03 s4,unnormalised turnout share (rejected form),0.955,0.954736,0.0005,True
+05 P5,C1 x_TRUST_ONLY(0.9),-0.1,-0.1,5e-05,True
+05 P5,C1 x_TAU_ONLY(0.9),-0.1054,-0.105361,5e-05,True
+05 P5,C1 x_BOTH(0.9),-0.2054,-0.205361,5e-05,True
+05 P5,C1 x_TRUST_ONLY(0.4),-0.6,-0.6,5e-05,True
+05 P5,C1 x_TAU_ONLY(0.4),-0.9163,-0.916291,5e-05,True
+05 P5,C1 x_BOTH(0.4),-1.5163,-1.516291,5e-05,True
+05 P5,C2 x_TRUST_ONLY(0.5),-1.2,-1.2,5e-05,True
+05 P5,C2 x_TAU_ONLY(0.5),0.1069,0.106853,5e-05,True
+05 P5,C2 x_BOTH(0.5),-1.8931,-1.893147,5e-05,True
+05 P5,C2 x_TRUST_ONLY(0.1),-2.8,-2.8,5e-05,True
+05 P5,C2 x_TAU_ONLY(0.1),-1.5026,-1.502585,5e-05,True
+05 P5,C2 x_BOTH(0.1),-5.1026,-5.102585,5e-05,True
+05 P5,C3 x_TRUST_ONLY(0.8),0.1,0.1,5e-05,True
+05 P5,C3 x_TAU_ONLY(0.8),0.0769,0.076856,5e-05,True
+05 P5,C3 x_BOTH(0.8),-0.1231,-0.123144,5e-05,True
+05 P5,C3 x_TRUST_ONLY(0.5),-0.2,-0.2,5e-05,True
+05 P5,C3 x_TAU_ONLY(0.5),-0.3931,-0.393147,5e-05,True
+05 P5,C3 x_BOTH(0.5),-0.8931,-0.893147,5e-05,True
+05 P5,C1 L(x_TRUST_ONLY(0.9)),0.475,0.475021,5e-05,True
+05 P5,C1 L(x_TAU_ONLY(0.9)),0.4737,0.473684,5e-05,True
+05 P5,C1 L(x_BOTH(0.9)),0.4488,0.44884,5e-05,True
+05 P5,C1 L(x_TRUST_ONLY(0.4)),0.3543,0.354344,5e-05,True
+05 P5,C1 L(x_TAU_ONLY(0.4)),0.2857,0.285714,5e-05,True
+05 P5,C1 L(x_BOTH(0.4)),0.18,0.180008,5e-05,True
+05 P5,C2 L(x_TRUST_ONLY(0.5)),0.2315,0.231475,5e-05,True
+05 P5,C2 L(x_TAU_ONLY(0.5)),0.5267,0.526688,5e-05,True
+05 P5,C2 L(x_BOTH(0.5)),0.1309,0.130886,5e-05,True
+05 P5,C2 L(x_TRUST_ONLY(0.1)),0.0573,0.057324,5e-05,True
+05 P5,C2 L(x_TAU_ONLY(0.1)),0.182,0.18204,5e-05,True
+05 P5,C2 L(x_BOTH(0.1)),0.006,0.006044,5e-05,True
+05 P9,C1 smooth Delta_BASE,0.0,0.0,0,True
+05 P9,C1 smooth Delta_TRUST_ONLY,0.1207,0.120677,5e-05,True
+05 P9,C1 smooth Delta_TAU_ONLY,0.188,0.18797,5e-05,True
+05 P9,C1 smooth Delta_BOTH,0.2688,0.268831,5e-05,True
+05 P9,C1 indicator Delta_BASE,0.0,0.0,0,True
+05 P9,C1 indicator Delta_TRUST_ONLY,0,0.0,0,True
+05 P9,C1 indicator Delta_TAU_ONLY,0,0.0,0,True
+05 P9,C1 indicator Delta_BOTH,0,0.0,0,True
+05 P9,C1 payoff-dependence flag (BOTH vs best single),1,1.0,0,True
+05 P9,C2 smooth Delta_BASE,0.0,0.0,0,True
+05 P9,C2 smooth Delta_TRUST_ONLY,0.1742,0.174151,5e-05,True
+05 P9,C2 smooth Delta_TAU_ONLY,0.3446,0.344648,5e-05,True
+05 P9,C2 smooth Delta_BOTH,0.1248,0.124842,5e-05,True
+05 P9,C2 indicator Delta_BASE,0.0,0.0,0,True
+05 P9,C2 indicator Delta_TRUST_ONLY,0,0.0,0,True
+05 P9,C2 indicator Delta_TAU_ONLY,1,1.0,0,True
+05 P9,C2 indicator Delta_BOTH,0,0.0,0,True
+05 P9,C2 payoff-dependence flag (BOTH vs best single),0,0.0,0,True
+05 P9,C3 smooth Delta_BASE,0.0,0.0,0,True
+05 P9,C3 smooth Delta_TRUST_ONLY,0.0748,0.074813,5e-05,True
+05 P9,C3 smooth Delta_TAU_ONLY,0.1162,0.116245,5e-05,True
+05 P9,C3 smooth Delta_BOTH,0.1788,0.178792,5e-05,True
+05 P9,C3 indicator Delta_BASE,0.0,0.0,0,True
+05 P9,C3 indicator Delta_TRUST_ONLY,1,1.0,0,True
+05 P9,C3 indicator Delta_TAU_ONLY,1,1.0,0,True
+05 P9,C3 indicator Delta_BOTH,0,0.0,0,True
+05 P9,C3 payoff-dependence flag (BOTH vs best single),1,1.0,0,True
+05 P9,P6_d0_0 smooth Delta_BASE,0.0,0.0,0,True
+05 P9,P6_d0_0 smooth Delta_TRUST_ONLY,-0.0069,-0.00693,5e-05,True
+05 P9,P6_d0_0 smooth Delta_TAU_ONLY,0.0833,0.083333,5e-05,True
+05 P9,P6_d0_0 smooth Delta_BOTH,-0.0173,-0.017303,5e-05,True
+05 P9,P6_d0_0 indicator Delta_BASE,0.0,0.0,0,True
+05 P9,P6_d0_0 indicator Delta_TRUST_ONLY,-0.25,-0.25,0,True
+05 P9,P6_d0_0 indicator Delta_TAU_ONLY,-0.25,-0.25,0,True
+05 P9,P6_d0_0 indicator Delta_BOTH,-0.25,-0.25,0,True
+05 P9,P6_d0_0 payoff-dependence flag (BOTH vs best single),1,1.0,0,True
+05 P9,P6_d0_0.3 smooth Delta_BASE,0.0,0.0,0,True
+05 P9,P6_d0_0.3 smooth Delta_TRUST_ONLY,-0.003,-0.002961,5e-05,True
+05 P9,P6_d0_0.3 smooth Delta_TAU_ONLY,0.1157,0.115739,5e-05,True
+05 P9,P6_d0_0.3 smooth Delta_BOTH,0.0032,0.00324,5e-05,True
+05 P9,P6_d0_0.3 indicator Delta_BASE,0.0,0.0,0,True
+05 P9,P6_d0_0.3 indicator Delta_TRUST_ONLY,-0.5,-0.5,0,True
+05 P9,P6_d0_0.3 indicator Delta_TAU_ONLY,-0.5,-0.5,0,True
+05 P9,P6_d0_0.3 indicator Delta_BOTH,-0.5,-0.5,0,True
+05 P9,P6_d0_0.3 payoff-dependence flag (BOTH vs best single),1,1.0,0,True
+05 P6,E pi(M) BASE,0.5,0.5,5e-05,True
+05 P6,E pi(O) BASE,0.5,0.5,5e-05,True
+05 P6,E pi(M) TRUST_ONLY,0.3775,0.377541,5e-05,True
+05 P6,E pi(O) TRUST_ONLY,0.3845,0.384471,5e-05,True
+05 P6,E pi(M) TAU_ONLY,0.3333,0.333333,5e-05,True
+05 P6,E pi(O) TAU_ONLY,0.25,0.25,5e-05,True
+05 P6,E pi(M) BOTH,0.2327,0.232697,5e-05,True
+05 P6,E pi(O) BOTH,0.25,0.25,5e-05,True
+05 P5,C1 B=0.15 dp=1 smooth choice TRUST_ONLY is M,0,0.0,0,True
+05 P5,C1 B=0.15 dp=1 smooth choice TAU_ONLY is M,1,1.0,0,True
+05 P5,C1 B=0.15 dp=1 smooth choice BOTH is M,1,1.0,0,True
+05 P5,C1 B=0.2 dp=1 smooth choice TRUST_ONLY is M,0,0.0,0,True
+05 P5,C1 B=0.2 dp=1 smooth choice TAU_ONLY is M,0,0.0,0,True
+05 P5,C1 B=0.2 dp=1 smooth choice BOTH is M,1,1.0,0,True
+05 P5,C2 B=0.15 dp=1 smooth choice TRUST_ONLY is M,1,1.0,0,True
+05 P5,C2 B=0.15 dp=1 smooth choice TAU_ONLY is M,1,1.0,0,True
+05 P5,C2 B=0.15 dp=1 smooth choice BOTH is M,0,0.0,0,True
